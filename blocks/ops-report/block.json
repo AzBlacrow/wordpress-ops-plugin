@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ops/report",
+  "title": "Ops Report",
+  "category": "widgets",
+  "icon": "chart-bar",
+  "description": "Sales summary and low-stock alerts by branch.",
+  "textdomain": "wordpress-ops-plugin",
+  "attributes": {
+    "showLowStock": { "type": "boolean", "default": true }
+  },
+  "editorScript": "file:./editor.js",
+  "style": "file:../../assets/ops-reports.css"
+}

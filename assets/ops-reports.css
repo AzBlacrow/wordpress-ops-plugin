@@ -1,0 +1,8 @@
+.ops-report { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.ops-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0; }
+.ops-kpis > div { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 14px; }
+.ops-kpis span { display: block; color: #646970; font-size: 13px; }
+.ops-kpis strong { font-size: 24px; }
+.ops-table { width: 100%; border-collapse: collapse; background: #fff; margin: 12px 0 20px; }
+.ops-table th, .ops-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #f0f0f1; }
+.ops-badge { background: #fbe7e5; color: #b3261e; border-radius: 999px; padding: 2px 9px; font-weight: 600; }
